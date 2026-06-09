@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="Insert Text action icon">
+  <rect width="72" height="72" rx="8" fill="#1f2937"/>
+  <path d="M18 19h36M36 19v34M27 53h18" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="52" cy="50" r="11" fill="#f97316"/>
+  <path d="M48 50h8M52 46v8" stroke="#fff7ed" stroke-width="3" stroke-linecap="round"/>
+</svg>

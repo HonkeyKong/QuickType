@@ -1,0 +1,35 @@
+{
+  "Name": "QuickType",
+  "PluginUUID": "org.honkeykong.QuickType",
+  "Author": "Ryan",
+  "Version": "1.0.0",
+  "Category": "QuickType",
+  "Icon": "icon",
+  "OS": [
+    {
+      "Platform": "linux"
+    }
+  ],
+  "CodePath": "text_inserter.py",
+  "CodePathLin": "text_inserter.py",
+  "PropertyInspectorPath": "pi/insert_text.html",
+  "Actions": [
+    {
+      "UUID": "org.honkeykong.QuickType.inserttext",
+      "Name": "Insert Text",
+      "Icon": "actions/insert-text",
+      "Tooltip": "Insert configured text into the focused Linux application",
+      "Controllers": ["Keypad"],
+      "PropertyInspectorPath": "pi/insert_text.html",
+      "States": [
+        {
+          "Image": "actionDefaultImage",
+          "Title": "😀",
+          "ShowTitle": true,
+          "TitleAlignment": "middle",
+          "FontSize": "28"
+        }
+      ]
+    }
+  ]
+}
