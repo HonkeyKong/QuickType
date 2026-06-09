@@ -2,4 +2,7 @@
 *.pyo
 *.pyc
 __pycache__/
+.serena/
+.agents/
+.codex/
 AGENTS.md
